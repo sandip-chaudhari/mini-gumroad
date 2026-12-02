@@ -90,3 +90,8 @@ presenter/node_modules/
 examples/**/node_modules/
 examples/**/*.db
 !examples/ghost-lite/.sprint-zero/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$.py.class
