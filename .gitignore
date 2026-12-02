@@ -95,3 +95,8 @@ examples/**/*.db
 __pycache__/
 *.py[cod]
 *$.py.class
+
+# Uploads
+server/uploads/*
+# Except:
+!server/uploads/.gitkeep
